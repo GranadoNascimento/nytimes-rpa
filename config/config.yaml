@@ -1,0 +1,10 @@
+site_url: "https://www.nytimes.com"
+search_phrase: "automation"
+sections:
+  - "Business"
+months: 3
+max_results: 50
+headless: true
+output_excel: "output/result.xlsx"
+images_folder: "output/images"
+timeout_ms: 30000
